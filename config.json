@@ -1,0 +1,49 @@
+{
+  "chunk_words": 120,
+  "chunk_overlap_sentences": 1,
+  "top_k": 5,
+  "embedder": "finetuned",
+  "minilm_layers": 6,
+  "max_tokens": 192,
+  "vector_index": "exact",
+  "ivf_clusters": 64,
+  "ivf_probe": 8,
+  "bm25_k1": 1.5,
+  "bm25_b": 0.75,
+  "rrf_k": 5,
+  "near_duplicate_threshold": 0.7,
+  "clause_threshold": 0.2,
+  "nli_support_threshold": 0.3,
+  "router_weights": {
+    "exact": {
+      "bm25": 1.0,
+      "dense": 0.3,
+      "clause": 0.3,
+      "graph": 0.0
+    },
+    "semantic": {
+      "bm25": 0.5,
+      "dense": 1.0,
+      "clause": 1.5,
+      "graph": 0.0
+    },
+    "temporal": {
+      "bm25": 1.0,
+      "dense": 0.5,
+      "clause": 1.0,
+      "graph": 1.0
+    },
+    "relationship": {
+      "bm25": 0.5,
+      "dense": 0.5,
+      "clause": 0.5,
+      "graph": 1.5
+    }
+  },
+  "intent_threshold": 0.3,
+  "list_threshold": 0.2,
+  "open_threshold": 0.05,
+  "question_threshold": 0.475,
+  "unfit_threshold": 0.8,
+  "cosine_threshold": 0.35
+}

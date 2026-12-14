@@ -1,0 +1,177 @@
+{
+  "chunk_size": {
+    "60": {
+      "recall@5": 0.633,
+      "mrr": 0.434,
+      "query_ms": 53.5,
+      "chunks": 8516,
+      "build_seconds": 138.2,
+      "answer_accuracy": 0.78,
+      "seconds_per_answer": 0.22
+    },
+    "120": {
+      "recall@5": 0.717,
+      "mrr": 0.519,
+      "query_ms": 39.4,
+      "chunks": 4571,
+      "build_seconds": 100.1,
+      "answer_accuracy": 0.771,
+      "seconds_per_answer": 0.26
+    },
+    "200": {
+      "recall@5": 0.683,
+      "mrr": 0.578,
+      "query_ms": 31.4,
+      "chunks": 2279,
+      "build_seconds": 64.6,
+      "answer_accuracy": 0.706,
+      "seconds_per_answer": 0.4
+    },
+    "300": {
+      "recall@5": 0.683,
+      "mrr": 0.549,
+      "query_ms": 29.1,
+      "chunks": 1342,
+      "build_seconds": 46.1,
+      "answer_accuracy": 0.716,
+      "seconds_per_answer": 0.5
+    }
+  },
+  "depth": {
+    "1": {
+      "recall": 0.283,
+      "answer_accuracy": 0.734,
+      "seconds_per_answer": 0.17
+    },
+    "3": {
+      "recall": 0.517,
+      "answer_accuracy": 0.761,
+      "seconds_per_answer": 0.21
+    },
+    "5": {
+      "recall": 0.55,
+      "answer_accuracy": 0.771,
+      "seconds_per_answer": 0.26
+    },
+    "10": {
+      "recall": 0.667,
+      "answer_accuracy": 0.78,
+      "seconds_per_answer": 0.36
+    },
+    "20": {
+      "recall": 0.783,
+      "answer_accuracy": 0.78,
+      "seconds_per_answer": 0.47
+    }
+  },
+  "embedding_model": {
+    "all-MiniLM-L6-v2": {
+      "recall@5": 0.317,
+      "mrr": 0.228,
+      "query_ms": 44.1,
+      "chunks_per_second": 61.9,
+      "size_mb": 45.4
+    },
+    "MiniLM fine-tuned": {
+      "recall@5": 0.717,
+      "mrr": 0.519,
+      "query_ms": 39.4,
+      "chunks_per_second": 56.9,
+      "size_mb": 45.2
+    },
+    "bge-small-en (int8)": {
+      "recall@5": 0.383,
+      "mrr": 0.267,
+      "query_ms": 50.3,
+      "chunks_per_second": 70.4,
+      "size_mb": 34.0
+    }
+  },
+  "model_layers": {
+    "2": {
+      "recall@5": 0.117,
+      "mrr": 0.073,
+      "query_ms": 39.9,
+      "chunks_per_second": 146.4,
+      "million_parameters": 15.5
+    },
+    "4": {
+      "recall@5": 0.333,
+      "mrr": 0.175,
+      "query_ms": 41.3,
+      "chunks_per_second": 82.6,
+      "million_parameters": 19.0
+    },
+    "6": {
+      "recall@5": 0.717,
+      "mrr": 0.519,
+      "query_ms": 43.7,
+      "chunks_per_second": 59.4,
+      "million_parameters": 22.6
+    }
+  },
+  "context_length": {
+    "64": {
+      "recall@5": 0.667,
+      "mrr": 0.513,
+      "query_ms": 40.8,
+      "chunks_per_second": 174.0
+    },
+    "128": {
+      "recall@5": 0.717,
+      "mrr": 0.546,
+      "query_ms": 40.4,
+      "chunks_per_second": 87.5
+    },
+    "192": {
+      "recall@5": 0.717,
+      "mrr": 0.519,
+      "query_ms": 45.5,
+      "chunks_per_second": 58.3
+    },
+    "256": {
+      "recall@5": 0.717,
+      "mrr": 0.512,
+      "query_ms": 45.3,
+      "chunks_per_second": 52.6
+    }
+  },
+  "index": {
+    "exact": {
+      "vectors": 11056,
+      "recall@10": 1.0,
+      "ms_per_query": 0.356
+    },
+    "ivf_probe_1": {
+      "recall@10": 0.513,
+      "ms_per_query": 0.086,
+      "build_seconds": 0.11
+    },
+    "ivf_probe_4": {
+      "recall@10": 0.743,
+      "ms_per_query": 0.372,
+      "build_seconds": 0.11
+    },
+    "ivf_probe_8": {
+      "recall@10": 0.871,
+      "ms_per_query": 0.958,
+      "build_seconds": 0.1
+    },
+    "ivf_probe_16": {
+      "recall@10": 0.951,
+      "ms_per_query": 1.811,
+      "build_seconds": 0.09
+    },
+    "ivf_probe_32": {
+      "recall@10": 0.989,
+      "ms_per_query": 4.401,
+      "build_seconds": 0.09
+    }
+  },
+  "latency_seconds": {
+    "bm25": 0.28,
+    "dense": 0.24,
+    "adaptive": 0.26,
+    "rerank": 0.48
+  }
+}

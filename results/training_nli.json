@@ -1,0 +1,69 @@
+{
+  "train": 9191,
+  "overlap_logreg": {
+    "contractnli_dev": {
+      "pairs": 1037,
+      "accuracy": 0.463,
+      "macro_f1": 0.378
+    },
+    "contractnli_test": {
+      "pairs": 2091,
+      "accuracy": 0.49,
+      "macro_f1": 0.416
+    },
+    "constructed_from_test_contracts": {
+      "pairs": 600,
+      "accuracy": 0.788,
+      "macro_f1": 0.782
+    },
+    "handwritten": {
+      "pairs": 24,
+      "accuracy": 0.583,
+      "macro_f1": 0.561
+    }
+  },
+  "frozen_minilm": {
+    "contractnli_dev": {
+      "pairs": 1037,
+      "accuracy": 0.718,
+      "macro_f1": 0.662
+    },
+    "contractnli_test": {
+      "pairs": 2091,
+      "accuracy": 0.721,
+      "macro_f1": 0.663
+    },
+    "constructed_from_test_contracts": {
+      "pairs": 600,
+      "accuracy": 0.573,
+      "macro_f1": 0.548
+    },
+    "handwritten": {
+      "pairs": 24,
+      "accuracy": 0.458,
+      "macro_f1": 0.416
+    }
+  },
+  "finetuned_minilm": {
+    "contractnli_dev": {
+      "pairs": 1037,
+      "accuracy": 0.903,
+      "macro_f1": 0.863
+    },
+    "contractnli_test": {
+      "pairs": 2091,
+      "accuracy": 0.917,
+      "macro_f1": 0.886
+    },
+    "constructed_from_test_contracts": {
+      "pairs": 600,
+      "accuracy": 0.975,
+      "macro_f1": 0.974
+    },
+    "handwritten": {
+      "pairs": 24,
+      "accuracy": 0.625,
+      "macro_f1": 0.593
+    }
+  }
+}

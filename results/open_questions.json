@@ -1,0 +1,301 @@
+{
+  "clause_questions": 25,
+  "off_topic_questions": 10,
+  "full": {
+    "clause_accuracy": 0.72,
+    "off_topic_abstained": 1.0,
+    "second_round_used": 9
+  },
+  "answers": [
+    {
+      "query": "Under which law is any of these contracts to be interpreted?",
+      "category": "Governing Law",
+      "correct": false,
+      "status": "supported",
+      "answer": "122 matching documents: ACCELERATEDTECHNOLOGIESHOLDINGCORP_04_24_2003_EX_10_13_JOINT_VENTURE_AGREEMENT.txt; AFSALABANCORPINC_08_01_1996_EX_1_1_AGENCY_AGREEMENT.pdf; AgapeAtpCorp_20191202_10_KA_EX_10_1_11911128_EX_10_1_Supply_Agreement.txt; AIRSPANNETWORKSINC_04_11_2000_EX_10_5_Distributor_Agreement.",
+      "second_round_used": false
+    },
+    {
+      "query": "What law governs any of these contracts?",
+      "category": "Governing Law",
+      "correct": false,
+      "status": "supported",
+      "answer": "122 matching documents: ACCELERATEDTECHNOLOGIESHOLDINGCORP_04_24_2003_EX_10_13_JOINT_VENTURE_AGREEMENT.txt; AFSALABANCORPINC_08_01_1996_EX_1_1_AGENCY_AGREEMENT.pdf; AgapeAtpCorp_20191202_10_KA_EX_10_1_11911128_EX_10_1_Supply_Agreement.txt; AIRSPANNETWORKSINC_04_11_2000_EX_10_5_Distributor_Agreement.",
+      "second_round_used": false
+    },
+    {
+      "query": "On what date was any of these contracts made?",
+      "category": "Agreement Date",
+      "correct": true,
+      "status": "supported",
+      "answer": "122 matching documents: ACCELERATEDTECHNOLOGIESHOLDINGCORP_04_24_2003_EX_10_13_JOINT_VENTURE_AGREEMENT.txt; AFSALABANCORPINC_08_01_1996_EX_1_1_AGENCY_AGREEMENT.pdf; AgapeAtpCorp_20191202_10_KA_EX_10_1_11911128_EX_10_1_Supply_Agreement.txt; AIRSPANNETWORKSINC_04_11_2000_EX_10_5_Distributor_Agreement.",
+      "second_round_used": false
+    },
+    {
+      "query": "When was any of these contracts concluded?",
+      "category": "Agreement Date",
+      "correct": false,
+      "status": "abstained",
+      "answer": "Not found in the collection.",
+      "second_round_used": true
+    },
+    {
+      "query": "From when does any of these contracts apply?",
+      "category": "Effective Date",
+      "correct": true,
+      "status": "supported",
+      "answer": "\"Source: DOVA PHARMACEUTICALS INC., 10-Q, 11/8/2018 CO-PROMOTION AGREEMENT This Co-Promotion Agreement (this \"Agreement\") is entered into and dated as of September 26, 2018 (the \"Effective Date\") by and between Dova Pharmaceuticals, Inc., a Delaware corporation (\"Dova\"), and Valeant Pharmaceuticals ",
+      "second_round_used": false
+    },
+    {
+      "query": "When does any of these contracts become effective?",
+      "category": "Effective Date",
+      "correct": true,
+      "status": "supported",
+      "answer": "\"Source: DOVA PHARMACEUTICALS INC., 10-Q, 11/8/2018 CO-PROMOTION AGREEMENT This Co-Promotion Agreement (this \"Agreement\") is entered into and dated as of September 26, 2018 (the \"Effective Date\") by and between Dova Pharmaceuticals, Inc., a Delaware corporation (\"Dova\"), and Valeant Pharmaceuticals ",
+      "second_round_used": false
+    },
+    {
+      "query": "When will any of these contracts expire?",
+      "category": "Expiration Date",
+      "correct": true,
+      "status": "supported",
+      "answer": "\"The term of this Agreement shall commence on the Effective Date and continue for a period of 1 year after the Effective Date, unless earlier terminated as set forth herein (the \"TERM\").\" [OMINTO_INC_03_29_2004_EX_10_RESELLER_AGREEMENT.docx] \"TERMS AND TERMINATION 9.1 TERM.\" [OMINTO_INC_03_29_2004_E",
+      "second_round_used": false
+    },
+    {
+      "query": "How long does any of these contracts run initially?",
+      "category": "Expiration Date",
+      "correct": false,
+      "status": "supported",
+      "answer": "\"The Business Plan relating to all Contract Years thereafter will be agreed upon not less than sixty (60) days (or at a mutually agreed upon date and location) prior to the start of the Contract Year to which it relates.\" [BIOPURECORP_06_30_1999_EX_10_13_AGENCY_AGREEMENT.html] \"The Business Plan rel",
+      "second_round_used": true
+    },
+    {
+      "query": "Does any of these contracts renew by itself, and for how long?",
+      "category": "Renewal Term",
+      "correct": true,
+      "status": "supported",
+      "answer": "\"This Agreement shall continue in effect from the Effective Date for a one (1) year period, unless earlier terminated as set forth below, and thereafter shall renew automatically for successive one (1) year periods unless either party gives the other party at least thirty (30) days prior written not",
+      "second_round_used": false
+    },
+    {
+      "query": "For what period is any of these contracts extended after the first term?",
+      "category": "Renewal Term",
+      "correct": true,
+      "status": "supported",
+      "answer": "Agreements with Renewal Term: AgapeAtpCorp_20191202_10_KA_EX_10_1_11911128_EX_10_1_Supply_Agreement.txt; AIRSPANNETWORKSINC_04_11_2000_EX_10_5_Distributor_Agreement.docx; BizzingoInc_20120322_8_K_EX_10_17_7504499_EX_10_17_Endorsement_Agreement.pdf; BOLIVARMININGCORP_05_23_2003_EX_2_1_VISP_WEB_SITE_B",
+      "second_round_used": false
+    },
+    {
+      "query": "How far in advance must someone give notice so that any of these contracts does not renew?",
+      "category": "Notice Period To Terminate Renewal",
+      "correct": true,
+      "status": "supported",
+      "answer": "\"This Agreement will automatically renew at the end of the Initial Term or a subsequent renewal term on a year to year basis (each, a \"Renewal Term\"), unless either party notifies the other at least 30 days prior to the end of the Initial Term or then current Renewal Term, as applicable, of its inte",
+      "second_round_used": false
+    },
+    {
+      "query": "May a party hand over any of these contracts to someone else without permission?",
+      "category": "Anti-Assignment",
+      "correct": true,
+      "status": "supported",
+      "answer": "\"ASSIGNMENT This Agreement shall not be assigned, in whole or in part, by either party without the prior consent of the other party, but shall be binding upon and shall inure to the benefit of the legal successors of the respective parties hereto; except that Seller may assign this Agreement, in who",
+      "second_round_used": false
+    },
+    {
+      "query": "What are the limits on assigning any of these contracts?",
+      "category": "Anti-Assignment",
+      "correct": true,
+      "status": "supported",
+      "answer": "Agreements with Anti-Assignment: AgapeAtpCorp_20191202_10_KA_EX_10_1_11911128_EX_10_1_Supply_Agreement.txt; AIRSPANNETWORKSINC_04_11_2000_EX_10_5_Distributor_Agreement.docx; AMBASSADOREYEWEARGROUPINC_11_17_1997_EX_10_28_ENDORSEMENT_AGREEMENT.json; ArconicRolledProductsCorp_20191217_10_12B_EX_2_7_119",
+      "second_round_used": false
+    },
+    {
+      "query": "What is the most a party can be made to pay under any of these contracts?",
+      "category": "Cap On Liability",
+      "correct": false,
+      "status": "supported",
+      "answer": "122 matching documents: ACCELERATEDTECHNOLOGIESHOLDINGCORP_04_24_2003_EX_10_13_JOINT_VENTURE_AGREEMENT.txt; AFSALABANCORPINC_08_01_1996_EX_1_1_AGENCY_AGREEMENT.pdf; AgapeAtpCorp_20191202_10_KA_EX_10_1_11911128_EX_10_1_Supply_Agreement.txt; AIRSPANNETWORKSINC_04_11_2000_EX_10_5_Distributor_Agreement.",
+      "second_round_used": false
+    },
+    {
+      "query": "How is liability limited in any of these contracts?",
+      "category": "Cap On Liability",
+      "correct": true,
+      "status": "supported",
+      "answer": "\"EXCLUDING LIABILITY FOR INFRINGEMENT CLAIMS AS DISCUSSED IN SECTION 9 OF THIS AGREEMENT, IN NO EVENT SHALL eGAIN BE LIABLE TO CUSTOMER FOR CONSEQUENTIAL, EXEMPLARY, INDIRECT, SPECIAL OR INCIDENTAL DAMAGES (INCLUDING, WITHOUT LIMITATION, LOST PROFITS), OR BE LIABLE TO ANY THIRD PARTY FOR ANY DAMAGES",
+      "second_round_used": false
+    },
+    {
+      "query": "Can a party walk away from any of these contracts without giving a reason?",
+      "category": "Termination For Convenience",
+      "correct": true,
+      "status": "supported",
+      "answer": "\"Notwithstanding any other provision of this Agreement, MMT may at any time terminate this Agreement on country-by-country basis, or in its entirety, upon [***] months' prior written notice to SIGA.\" [SigaTechnologiesInc_20190603_8_K_EX_10_1_11695818_EX_10_1_Promotion_Agreement.html] \"SIGA may termi",
+      "second_round_used": false
+    },
+    {
+      "query": "Is anyone allowed to examine the records of the other side under any of these contracts?",
+      "category": "Audit Rights",
+      "correct": true,
+      "status": "supported",
+      "answer": "\"Each party will have the right to engage an independent third party to audit the books and records of the other party relevant to the calculation of Retail Impressions or CNET Sales, upon reasonable notice and during normal business hours, and the other party will provide reasonable cooperation in ",
+      "second_round_used": false
+    },
+    {
+      "query": "Does any of these contracts tie a party exclusively to the other?",
+      "category": "Exclusivity",
+      "correct": false,
+      "status": "supported",
+      "answer": "\"A party that is not a party to this Agreement shall have no rights under the Contracts (Rights of Third Parties) Act (Cap 53B) to enforce any of the terms in this Agreement.\" [WestPharmaceuticalServicesInc_20200116_8_K_EX_10_1_11947529_EX_10_1_Supply_Agree.txt] \"Parties agree to exclude the applica",
+      "second_round_used": false
+    },
+    {
+      "query": "Is a party forbidden to run a competing business under any of these contracts?",
+      "category": "Non-Compete",
+      "correct": true,
+      "status": "supported",
+      "answer": "\"Except as provided for in Section 3.8, Monsanto covenants and agrees that for the Noncompetition Period, Monsanto will not, nor will it permit any Affiliate to, directly or indirectly, own, manage, operate or control, or participate in the ownership, management, operation or control of, or be conne",
+      "second_round_used": false
+    },
+    {
+      "query": "What licence is granted in any of these contracts?",
+      "category": "License Grant",
+      "correct": true,
+      "status": "supported",
+      "answer": "Agreements with License Grant: AIRSPANNETWORKSINC_04_11_2000_EX_10_5_Distributor_Agreement.docx; AMBASSADOREYEWEARGROUPINC_11_17_1997_EX_10_28_ENDORSEMENT_AGREEMENT.json; ArconicRolledProductsCorp_20191217_10_12B_EX_2_7_11923804_EX_2_7_Trademark_Licen.pdf; ArconicRolledProductsCorp_20191217_10_12B_E",
+      "second_round_used": false
+    },
+    {
+      "query": "What cover must a party insure itself for under any of these contracts?",
+      "category": "Insurance",
+      "correct": true,
+      "status": "supported",
+      "answer": "Agreements with Insurance: AFSALABANCORPINC_08_01_1996_EX_1_1_AGENCY_AGREEMENT.pdf; AgapeAtpCorp_20191202_10_KA_EX_10_1_11911128_EX_10_1_Supply_Agreement.txt; AMBASSADOREYEWEARGROUPINC_11_17_1997_EX_10_28_ENDORSEMENT_AGREEMENT.json; BIOPURECORP_06_30_1999_EX_10_13_AGENCY_AGREEMENT.html; BizzingoInc_",
+      "second_round_used": false
+    },
+    {
+      "query": "Is there a minimum amount that must be bought or ordered under any of these contracts?",
+      "category": "Minimum Commitment",
+      "correct": true,
+      "status": "supported",
+      "answer": "\"In the event the Company is unable to sell a minimum of 935,000 Shares within the period herein provided, this Agreement shall terminate, and the Company shall refund to any persons who have subscribed for any of the Shares, the full amount which it may have received from them plus accrued interest",
+      "second_round_used": false
+    },
+    {
+      "query": "Are the parties prevented from poaching each other's staff under any of these contracts?",
+      "category": "No-Solicit Of Employees",
+      "correct": false,
+      "status": "abstained",
+      "answer": "Not found in the collection.",
+      "second_round_used": true
+    },
+    {
+      "query": "What follows under any of these contracts if a party is taken over?",
+      "category": "Change Of Control",
+      "correct": true,
+      "status": "supported",
+      "answer": "Agreements with Change Of Control: AgapeAtpCorp_20191202_10_KA_EX_10_1_11911128_EX_10_1_Supply_Agreement.txt; ArconicRolledProductsCorp_20191217_10_12B_EX_2_7_11923804_EX_2_7_Trademark_Licen.pdf; ArconicRolledProductsCorp_20191217_10_12B_EX_2_7_11923804_EX_2_7_Trademark_Licen_second_copy.txt; BIOPUR",
+      "second_round_used": false
+    },
+    {
+      "query": "For how long are defects covered under any of these contracts?",
+      "category": "Warranty Duration",
+      "correct": true,
+      "status": "supported",
+      "answer": "\"Airspan warrants that, following repair or replacement, the repaired or replaced Equipment or Software by Airspan shall be free from defects in materials and faulty workmanship and that the Software will conform in all material respects to Airspan's published specifications therefor for ninety (90)",
+      "second_round_used": false
+    },
+    {
+      "query": "What is the boiling point of liquid nitrogen?",
+      "category": null,
+      "correct": true,
+      "status": "abstained",
+      "answer": "Not found in the collection.",
+      "second_round_used": true
+    },
+    {
+      "query": "Who won the football world cup in 2018?",
+      "category": null,
+      "correct": true,
+      "status": "abstained",
+      "answer": "Not found in the collection.",
+      "second_round_used": true
+    },
+    {
+      "query": "How do I bake sourdough bread?",
+      "category": null,
+      "correct": true,
+      "status": "abstained",
+      "answer": "Not found in the collection.",
+      "second_round_used": true
+    },
+    {
+      "query": "What is the capital of Mongolia?",
+      "category": null,
+      "correct": true,
+      "status": "abstained",
+      "answer": "Not found: no document about 'mongolia'.",
+      "second_round_used": false
+    },
+    {
+      "query": "How tall is Mount Everest?",
+      "category": null,
+      "correct": true,
+      "status": "abstained",
+      "answer": "Not found: no document about 'mount everest'.",
+      "second_round_used": false
+    },
+    {
+      "query": "Which planet has the most moons?",
+      "category": null,
+      "correct": true,
+      "status": "abstained",
+      "answer": "Not found in the collection.",
+      "second_round_used": true
+    },
+    {
+      "query": "What is a good exercise plan for beginners?",
+      "category": null,
+      "correct": true,
+      "status": "abstained",
+      "answer": "Not found in the collection.",
+      "second_round_used": true
+    },
+    {
+      "query": "When does the next train to Berlin leave?",
+      "category": null,
+      "correct": true,
+      "status": "abstained",
+      "answer": "Not found: no document about 'berlin'.",
+      "second_round_used": false
+    },
+    {
+      "query": "How is the weather in Mannheim?",
+      "category": null,
+      "correct": true,
+      "status": "abstained",
+      "answer": "Not found: no document about 'mannheim'.",
+      "second_round_used": false
+    },
+    {
+      "query": "What is the square root of 1764?",
+      "category": null,
+      "correct": true,
+      "status": "abstained",
+      "answer": "Not found in the collection.",
+      "second_round_used": true
+    }
+  ],
+  "without_second_round": {
+    "clause_accuracy": 0.72,
+    "off_topic_abstained": 1.0,
+    "second_round_used": 0
+  },
+  "without_question_check": {
+    "clause_accuracy": 0.76,
+    "off_topic_abstained": 0.8,
+    "second_round_used": 6
+  }
+}

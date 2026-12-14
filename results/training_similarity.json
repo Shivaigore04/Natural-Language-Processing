@@ -1,0 +1,25 @@
+{
+  "train_examples": 1600,
+  "test_contracts": 102,
+  "bm25": {
+    "recall@1": 0.439,
+    "recall@3": 0.634,
+    "recall@5": 0.715,
+    "mrr": 0.561,
+    "questions": 1038
+  },
+  "pretrained_minilm": {
+    "recall@1": 0.391,
+    "recall@3": 0.563,
+    "recall@5": 0.644,
+    "mrr": 0.507,
+    "questions": 1038
+  },
+  "finetuned_minilm": {
+    "recall@1": 0.684,
+    "recall@3": 0.854,
+    "recall@5": 0.891,
+    "mrr": 0.776,
+    "questions": 1038
+  }
+}

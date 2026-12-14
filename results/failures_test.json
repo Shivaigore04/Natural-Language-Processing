@@ -1,0 +1,428 @@
+{
+  "wrong intent (asked clause type misread)": {
+    "count": 18,
+    "examples": [
+      {
+        "id": "q009",
+        "query": "May a party hand over the maintenance agreement of MTS, INC. to someone else without permission?",
+        "answer": "\"(g) This Agreement may not be changed, released or discharged except by a written agreement entered into by duly authorized representatives of the parties.\" [TRIZETTOGROUPINC_08_18_1999_EX_10_17_TECHNICAL_INFRASTRUCTURE_MAINTENANCE_AGREEM.html]",
+        "gold": [
+          "The Customer shall not assign or transfer its rights or                   obligations under this Agreement except with MMMW's prior                   written consent; any prohibited assignment or transfer shall                   be void."
+        ],
+        "intent": "open"
+      },
+      {
+        "id": "q023",
+        "query": "May a party hand over the collaboration agreement of MG Capital Management Ltd. to someone else without permission?",
+        "answer": "\"Lombard Will Also Begin Serving as Directors Immediately, With Mr. Glazer to Serve as Chairman of the Board Recent Collaboration With Stockholders Will Result in More Than 50% of the Board Being Refreshed Following the 2020 Annual Meeting MG Capital Agrees to Withdraw its Consent Solicitation and Nomination Notice NEW YORK, May 14, 2020 (GLOBE NEWSWIRE)\u2014HC2 Holdings, Inc. (\"HC2\" or the \"Company\") (NYSE: HCHC), a diversified holding company, and MG Capital Management, Ltd. (together with Percy Rockdale LLC and Rio Royal LLC, \"MG Capital\") today announced a settlement agreement to\" [HC2HOLDINGS_INC_05_14_2020_EX_10_1_COOPERATION_AGREEMENT.txt] \"and without regard to any short position under any such contract or arrangement), (g) the MG Capital Parties have not entered into or maintained, and will not enter into or maintain, any economic, compensatory, pecuniary or other arrangements with any director of the Company for serving as a nominee or director of the Company, (h) no person other than the MG Capital Parties has any rights with respect to the shares of Common Stock beneficially owned by the MG Capital Parties and (i) none of the MG Capital Parties or\" [HC2HOLDINGS_INC_05_14_2020_EX_10_1_COOPERATION_AGREEMENT.txt] \"(b) The MG Capital Parties, on behalf of themselves and their Affiliates and Associates, shall irrevocably withdraw their Nomination Notice and any related materials or notices submitted to the Company in connection therewith and shall agree to terminate any solicitation of proxies in connection with the 2020 Annual Meeting.\" [HC2HOLDINGS_INC_05_14_2020_EX_10_1_COOPERATION_AGREEMENT.txt]",
+        "gold": [
+          "No Party may assign its rights or delegate its obligations under this Agreement, whether by operation of law or otherwise, without the prior written consent of the other Party, and any assignment in contravention hereof will be null and void."
+        ],
+        "intent": "open"
+      },
+      {
+        "id": "q024",
+        "query": "May a party hand over the supply agreement of ORGANIC PREPARATIONS INC. to someone else without permission?",
+        "answer": "\"ODM Supply Agreement 6 Organic Preparations INC. & Agape ATP International Holding Limited Source: AGAPE ATP CORP, 10-K/A, 12/2/2019 (e) If control of either party shall pass from the present shareholders or owners or controllers to other persons whom the other party shall in their absolute discretion regard as unsuitable.\" [AgapeAtpCorp_20191202_10_KA_EX_10_1_11911128_EX_10_1_Supply_Agreement.txt] \"ODM Supply Agreement 8 Organic Preparations INC. & Agape ATP International Holding Limited Source: AGAPE ATP CORP, 10-K/A, 12/2/2019 14.5 No Implied Waivers The failure of either party at any time to require performance by the other of any provision hereof shall not affect the right of such party to require performance at any time thereafter, nor shall the waiver of either party of a breach of any provision hereof be taken or held to be a waiver of a provision itself.\" [AgapeAtpCorp_20191202_10_KA_EX_10_1_11911128_EX_10_1_Supply_Agreement.txt]",
+        "gold": [
+          "The Manufacturer may not transfer or assign any of its rights or obligations under this agreement without the prior written consent of the Customer.",
+          "The Customer may not freely transfer or assign its rights or obligations under this agreement without the prior written consent of the Manufacturer.",
+          "On either party assigning or attempting to assign this agreement without the prior written consent of the other party."
+        ],
+        "intent": "open"
+      },
+      {
+        "id": "q032",
+        "query": "May a party hand over the co-branding agreement of About.com, Inc. to someone else without permission?",
+        "answer": "\"EXHIBIT 10.3 [ABOUT LOGO] CO-BRANDING AGREEMENT This Agreement (the \"Agreement\"), dated this 19th day of January, 2001 (the \"Effective Date\"), is by and between About.com, Inc. (\"About\"), a Delaware corporation, located at 1440 Broadway, 19th Floor, New York, NY 10018 and ebix.com, Inc. (\"ebix\"), a Delaware corporation, located at 1900 E.Golf Road, Schaumberg, IL 60173 W I T N E S S E T H: WHEREAS, About owns and operates an Internet service known as About.com, currently located at the URL HTTP://WWW.ABOUT.COM, at which users may access a variety of\" [EbixInc_20010515_10_Q_EX_10_3_4049767_EX_10_3_Co_Branding_Agreement.docx]",
+        "gold": [
+          "Neither party may assign the Agreement without the written consent of the other party, which consent shall not be unreasonably withheld or delayed, except that either party may assign the Agreement without obtaining the consent of the other party to an affiliate or successor by way of purchase, merger, consolidation or similar transaction, subject to the requirement that the Agreement shall be binding and enforceable against any successor or assign."
+        ],
+        "intent": "open"
+      },
+      {
+        "id": "q041",
+        "query": "How long does the development agreement of Harpoon Therapeutics, Inc. run initially?",
+        "answer": "\"73 SCHEDULES Schedule 1.84 Initial Development Plan Schedule 1.99 Licensed Compound Schedule 3.7 Pre-Approved Third Party Providers Schedule 10.2 Disclosure Schedules Schedule 10.2.1 Existing Patents Schedule 13.7.3 Arbitration - iii - Source: HARPOON THERAPEUTICS, INC., 10-K, 3/12/2020 DEVELOPMENT AND OPTION AGREEMENT This Development and Option Agreement (the \"Agreement\") is made and entered into effective as of November 20, 2019 (the \"Effective Date\") by and between Harpoon Therapeutics, Inc., a Delaware corporation (\"Harpoon\"), and AbbVie Biotechnology Ltd, a Bermuda corporation (\"AbbVie\").\" [HarpoonTherapeuticsInc_20200312_10_K_EX_10_18_12051356_EX_10_18_Development_Agre.json] \"right to use such Information or other materials in the Development or Commercialization of the Licensed Compounds or the Licensed Products as set forth in this Agreement. - 56 - Source: HARPOON THERAPEUTICS, INC., 10-K, 3/12/2020 10.2.11 Harpoon has made (and will make) available to AbbVie, as set forth in Section 3.5.1, all Regulatory Documentation and Harpoon Know-How and all such Regulatory Documentation and Harpoon Know-How are (and, if made available after the Effective Date, will be), to Harpoon's Knowledge, true, complete, and correct.\" [HarpoonTherapeuticsInc_20200312_10_K_EX_10_18_12051356_EX_10_18_Development_Agre.json] \"The Final Development Report shall include [***]. - 7 - Source: HARPOON THERAPEUTICS, INC., 10-K, 3/12/2020 1.65 \"First Commercial Sale\" means, with respect to a Licensed Product and a country, the first sale for monetary value for use or consumption by the end user of such Licensed Product in such country after Regulatory Approval for such Licensed Product has been obtained in such country. [***] shall not be construed as a First Commercial Sale.\" [HarpoonTherapeuticsInc_20200312_10_K_EX_10_18_12051356_EX_10_18_Development_Agre.json]",
+        "gold": [
+          "This Agreement shall commence on the Effective Date and, unless earlier terminated in accordance herewith, shall continue in force and effect until (a) the date of expiration of the last Royalty Term for the last Licensed Product, or (b) the expiration of the License Option Period and the failure of AbbVie to exercise the License Option (such period, the \"Term\")."
+        ],
+        "intent": "open"
+      },
+      {
+        "id": "q062",
+        "query": "How long does the joint venture agreement of Baoding Fengfan Group Limited Liability Company run initially?",
+        "answer": "\"EXHIBIT 10.3 JOINT VENTURE CONTRACT CHAPTER 1 GENERAL PROVISIONS In accordance with the Law of the People's Republic of China on Joint Ventures Using Chinese and Foreign Investment (the \"Joint Venture Law\") and other relevant Chinese laws and regulations, Fengfan Group Limited Liability Company and Valence Technology Inc., in accordance with the principle of equality and mutual benefit and through friendly consultations, agree to jointly invest to establish a joint venture enterprise in Baoding City, Hebei Province of the People's Republic of China.\" [VALENCETECHNOLOGYINC_02_14_2003_EX_10_JOINT_VENTURE_CONTRACT.docx] \"Baoding Fengfan Group Limited Liability Company (hereinafter referred to as Party A), established and existing under the laws of the People's Republic of China (\"PRC\"), registered with the No. 1306001000338 Business License in China.\" [VALENCETECHNOLOGYINC_02_14_2003_EX_10_JOINT_VENTURE_CONTRACT.docx] \"Article 24 Name of Joint Venture Company in Chinese characters: [**[VALENCE IN CHINESE] ********] Joint Venture Company in English: [FENGFAN - VALENCE BATTERY COMPANY, LTD.] Legal address of Joint Venture Company: [Baoding City High and New Technology Zone, Baoding City, Hebei Province, the People's Republic of China.] Article 25 The Joint Venture Company shall be an enterprise legal person under the laws of China.\" [VALENCETECHNOLOGYINC_02_14_2003_EX_10_JOINT_VENTURE_CONTRACT.docx]",
+        "gold": [
+          "The Contract Term shall extend for a period of fifty (50) years."
+        ],
+        "intent": "open"
+      }
+    ]
+  },
+  "wrong passage chosen": {
+    "count": 16,
+    "examples": [
+      {
+        "id": "q012",
+        "query": "When will the development agreement of TEKNIK DIGITAL ARTS INC. expire?",
+        "answer": "The expiration date is August 6, 2004 [HALITRON_INC_03_01_2005_EX_10_15_SPONSORSHIP_AND_DEVELOPMENT_AGREEMENT.json].",
+        "gold": [
+          "The term of this Agreement (the \"Term\") shall commence on the Effective Date and terminate at the end of the Exclusivity Period (i.e., a three (3) year period commencing on the Effective Date)."
+        ],
+        "intent": "Expiration Date"
+      },
+      {
+        "id": "q046",
+        "query": "When does the co-branding agreement of PC QUOTE, INC. become effective?",
+        "answer": "The effective date is December 9, 1996 [PcquoteComInc_19990721_S_1A_EX_10_11_6377149_EX_10_11_Co_Branding_Agreement2.json]. An earlier version says OCTOBER 11, 1996; this is different version / period: PcquoteComInc_19990721_S_1A_EX_10_11_6377149_EX_10_11_Co_Branding_Agreement2.json is a later amendment (dated 1996-12-09) that replaces the term in PcquoteComInc_19990721_S_1A_EX_10_11_6377149_EX_10_11_Co_Branding_Agreement1.html.",
+        "gold": [
+          "The effective date for purposes of this Agreement is the contract date as specified on the signature page of this Agreement.",
+          "10-11-96"
+        ],
+        "intent": "Effective Date"
+      },
+      {
+        "id": "q054",
+        "query": "When will the joint venture agreement of IMPCO Technologies Inc. expire?",
+        "answer": "\"\"Effective Date\" shall mean the date on which the Parties sign and execute this Agreement .\" [IMPCOTECHNOLOGIESINC_04_15_2003_EX_10_65_JOINT_VENTURE_AGREEMENT.docx]",
+        "gold": [
+          "This Agreement shall become effective on the date of execution and shall continue in force and effect for an indefinite term thereafter unless terminated pursuant to the provisions of Article 16 or by all the Parties in writing."
+        ],
+        "intent": "Expiration Date"
+      },
+      {
+        "id": "q064",
+        "query": "When does the service agreement of Purinix Pharmaceuticals LLC become effective?",
+        "answer": "The effective date is May 25th, 2018 [PAXMEDICA_INC_07_02_2020_EX_10_12_Master_Service_Agreement.pdf].",
+        "gold": [
+          "25/05/2008",
+          "This Agreement shall take effect on the date of signature of the Agreement by both parties and shall terminate when all obligations required of both parties hereunder are performed unless either terminated earlier or extended by the parties pursuant to the terms of this Agreement subject to clause 4.0."
+        ],
+        "intent": "Effective Date"
+      },
+      {
+        "id": "q071",
+        "query": "When will the agency agreement of Biopure Corporation expire?",
+        "answer": "The expiration date is January 31, 1999 [BIOPURECORP_06_30_1999_EX_10_13_AGENCY_AGREEMENT.html].",
+        "gold": [
+          "This Agreement will become effective as of the date first written above and will continue in effect thereafter until terminated pursuant to Paragraph 4.2 below."
+        ],
+        "intent": "Expiration Date"
+      },
+      {
+        "id": "q075",
+        "query": "When was the promotion agreement of Dova Pharmaceuticals, Inc. concluded?",
+        "answer": "The agreement date is March 29, 2016 [DovaPharmaceuticalsInc_20181108_10_Q_EX_10_2_11414857_EX_10_2_Promotion_Agreemen.txt].",
+        "gold": [
+          "September 26, 2018"
+        ],
+        "intent": "Agreement Date"
+      }
+    ]
+  },
+  "abstained although the clause exists": {
+    "count": 13,
+    "examples": [
+      {
+        "id": "q019",
+        "query": "What follows under the development agreement of EL POLLO LOCO, INC. if a party is taken over?",
+        "answer": "Not found: the retrieved text does not contain a Change Of Control clause. I do not answer by guessing.",
+        "gold": [
+          "Franchisor reserves the right to approve or disapprove any Transfer as its sole and absolute right.",
+          "For purposes of this Section, a sale of stock, or any membership or partnership interest in Developer, or a merger or other combination of Developer shall be considered a transfer of Developer's interest prohibited hereunder.",
+          "The following events shall constitute a default by Developer, which shall result in El Pollo Loco's right to declare the termination of this Agreement, if such default is not cured within thirty (30) days after written notice by Franchisor to Developer:",
+          "d. Any change, transfer or conveyance (\"Transfer\") in the ownership of Developer, which Transfer has not been approved in advance by Franchisor."
+        ],
+        "intent": "Change Of Control"
+      },
+      {
+        "id": "q025",
+        "query": "What is the most a party can be made to pay under the franchise agreement of The Grilled Cheese Truck, Inc.?",
+        "answer": "Not found: the retrieved text does not contain information answering this question. I do not answer by guessing.",
+        "gold": [
+          "Any and all claims and actions arising out of or relating to this Agreement, the relationship of you and us, or your operation of the Franchised Business, brought by any party hereto against the other, shall be commenced within two (2) years from the occurrence of the facts giving rise to such claim or action, or such claim or action shall be barred."
+        ],
+        "intent": "open"
+      },
+      {
+        "id": "q044",
+        "query": "Is a party forbidden to run a competing business under the endorsement agreement of SQUARE TWO GOLF INC.?",
+        "answer": "Not found: the retrieved text does not contain a Non-Compete clause. I do not answer by guessing.",
+        "gold": [
+          "To avoid any possibility of confusion of the public, trademark infringement or interference with the rights of the Company, the Professional agrees not to endorse, license or otherwise authorize the use of her name, likeness or image in connection with another company's golf clubs or golf-related clothing or equipment during the Term and for a period of two (2) years thereafter.",
+          "The Professional agrees to divest herself of any management or control interest that she currently has in any entity that is a competitor of\n\n\n\n\n\nthe Company, and not to acquire any such interest during the Term.",
+          "The Professional agrees (i) to use no golf bag bearing any identification of a competitor of the Company and (ii) to wear no apparel bearing any identification of a competitor of the Company, and will prohibit any caddy of hers from bearing any such identification."
+        ],
+        "intent": "Non-Compete"
+      },
+      {
+        "id": "q052",
+        "query": "Is a party forbidden to run a competing business under the supply agreement of ORGANIC PREPARATIONS INC.?",
+        "answer": "Not found: the retrieved text does not contain a Non-Compete clause. I do not answer by guessing.",
+        "gold": [
+          "The Manufacturer agrees that the Customer has the right under this agreement to consider, source, promote, market and sell other product outside of the products listed in Schedule A of this agreement in line with the following assumptions: That they are non-competing products to the range of products or those products listed in schedule A of this agreement."
+        ],
+        "intent": "Non-Compete"
+      },
+      {
+        "id": "q053",
+        "query": "May a party hand over the endorsement agreement of SQUARE TWO GOLF INC. to someone else without permission?",
+        "answer": "Not found: the retrieved text does not contain information answering this question. I do not answer by guessing.",
+        "gold": [
+          "The sum of the Quarterly Grant Numbers in each calendar year of the Term shall not exceed fifteen thousand (15,000). The options will expire five (5) years after each grant date.",
+          "Any attempt to assign, transfer or alienate the Options without the prior written consent of the Company shall be void.",
+          "Any attempted assignment by the Professional without the prior written consent of the Company shall be void.",
+          "This Agreement is not assignable by the Professional but is assignable by the Company to any affiliate or successor entity. Any attempted assignment by the Professional without the prior written consent of the Company shall be void.",
+          "The Options shall not be assigned, transferred or alienated by the Professional."
+        ],
+        "intent": "open"
+      },
+      {
+        "id": "q058",
+        "query": "What is the most a party can be made to pay under the distributor agreement of PACIRA PHARMACEUTICALS, INC.?",
+        "answer": "Not found: the retrieved text does not contain information answering this question. I do not answer by guessing.",
+        "gold": [
+          "however that such limitation shall not apply to the extent that EKR or any EKR Indemnified Party is required to pay in excess of such  amount to a third party in respect of a final judgment or order obtained by the third party or as a result of PPI's breach of Section 7.2.12 of  the Supply Agreement.",
+          "Any and all liability of PPI to EKR howsoever arising in respect of this Agreement, the Transition Services and Inventory Agreement or the Supply Agreement and their performance, in contract tort or otherwise, shall be limited (except for death or  personal injury caused by the negligence of PPI or its employees while acting in the course of their employment) to [**] US Dollars ($[**]);  provided",
+          "Notwithstanding anything contained in this Agreement or the Transition Services and Inventory Agreement or the  Supply Agreement in no circumstance shall either Party be liable to the other in contract, tort (including negligence or breach of statutory  duty) or otherwise howsoever, and whatever the cause thereof, for any special, indirect or consequential loss or damage of any nature  whatsoever except in the cases of fraud or intentional misconduct or in the case of PPI as a result of PPI's breach of Section 7.2.12 of the  Supply Agreement.",
+          "Any and all liability of EKR to PPI howsoever arising in respect of this Agreement, the Transition Services and Inventory Agreement or the Supply Agreement and their performance in contract tort or otherwise shall be limited (except for death or  personal injury caused by the negligence of EKR or its employees while acting in the course of their employment, and except in relation to  any specified payment, lump sum, milestone or royalty payment unpaid) to [**] US Dollars ($[**]); provided however that such limitation  shall not apply to the extent that PPI or any PPI Indemnified Party is required to pay in excess of such amount to a third party in respect of a  final judgment or order obtained by the third party."
+        ],
+        "intent": "open"
+      }
+    ]
+  },
+  "answered although the clause is absent": {
+    "count": 11,
+    "examples": [
+      {
+        "id": "q152",
+        "query": "When does the distributor agreement of Cisco Systems, Inc. become effective?",
+        "answer": "The effective date is 8/4/10 [ScansourceInc_20190822_10_K_EX_10_39_11793959_EX_10_39_Distributor_Agreement.docx].",
+        "gold": [],
+        "intent": "Effective Date"
+      },
+      {
+        "id": "q159",
+        "query": "How is liability limited in the co-branding agreement of A.B. Watley, Inc.?",
+        "answer": "\"IN NO EVENT WILL EITHER PARTY BE RESPONSIBLE FOR LOST PROFITS OR SPECIAL INDIRECT, INCIDENTAL OR CONSEQUENTIAL DAMAGES WHICH ABW OR PCQ INCUR OR EXPERIENCE ON ACCOUNT OF ENTERING INTO OR RELYING ON THIS AGREEMENT, EVEN IF PCQ OR ABW HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.\" [PcquoteComInc_19990721_S_1A_EX_10_11_6377149_EX_10_11_Co_Branding_Agreement1.html] \"SUCH LIMITATION SHALL BE THE EXTENT OF PCQ OR ABW'S LIABILITY REGARDLESS OF THE FORM IN WHICH ANY LEGAL OR EQUITABLE ACTION MAY BE BROUGHT AGAINST PCQ OR ABW, AND THE FOREGOING SHALL CONSTITUTE PCQ'S OR ABW'S SOLE REMEDY.\" [PcquoteComInc_19990721_S_1A_EX_10_11_6377149_EX_10_11_Co_Branding_Agreement1.html] \"LIABILITY UNDER THIS AGREEMENT FROM ANY AND ALL CAUSES, INCLUDING, BUT NOT LIMITED TO, PROGRAM MALFUNCTION OR OPERATIONAL NEGLIGENCE, SHALL BE LIMITED TO GENERAL MONEY DAMAGES IN AN AMOUNT NOT TO EXCEED THE TOTAL CHARGES PAID BY ABW FOR THE SERVICES DURING THE MOST RECENT TWELVE (12) MONTHS OF THE AGREEMENT.\" [PcquoteComInc_19990721_S_1A_EX_10_11_6377149_EX_10_11_Co_Branding_Agreement1.html]",
+        "gold": [],
+        "intent": "Cap On Liability"
+      },
+      {
+        "id": "q160",
+        "query": "Does the joint venture agreement of Pivotal Self Service Tech, Inc. tie a party exclusively to the other?",
+        "answer": "\"EXHIBIT 10.13 JOINT VENTURE AGREEMENT Collectible Concepts Group, Inc. (\"CCGI\") and Pivotal Self Service Tech, Inc. (\"PVSS\"), (the \"Parties\" or \"Joint Venturers\" if referred to collectively, or the \"Party\" or Joint Venturer\" if referred to singularly), by this Agreement associate themselves as business associates, and not as partners, in the formation of a joint venture (the \"Joint Venture\"), for the purpose of engaging generally in the business provided for by terms and provisions of this Agreement.\" [ACCELERATEDTECHNOLOGIESHOLDINGCORP_04_24_2003_EX_10_13_JOINT_VENTURE_AGREEMENT.txt] \"distributors to sell the Products into specific retail channels 4) Prepare marketing materials for sales agents', representatives' and distributors' use in presentations to prospective clients 5) Engage in any support activities required to promote and sell the Products 6) Provide fulfillment services through affiliates for final distribution of the Products Pivotal Self Service Tech, Inc. will: 1) Provide the Products in accordance with the specifications and quantities and time frames designated by CCGI 2) Provision any additional Products deemed by the Joint Venturers to be salable through the channels established\" [ACCELERATEDTECHNOLOGIESHOLDINGCORP_04_24_2003_EX_10_13_JOINT_VENTURE_AGREEMENT.txt]",
+        "gold": [],
+        "intent": "open"
+      },
+      {
+        "id": "q161",
+        "query": "Does the non-compete agreement of GLAMIS GOLD LTD. tie a party exclusively to the other?",
+        "answer": "\"PART 2 NON COMPETITION AND RIGHT OF FIRST REFUSAL Non-Competition by Western Copper 2.1 Western Copper covenants and agrees with Glamis that, for a period of 2 years after the Effective Date, it will not, directly or indirectly, either individually or in partnership or jointly or in conjunction with any Person, which will include being a principal, agent, shareholder, or advisor of such Person or in any other manner whatsoever, (a) carry on or be engaged in Mining Activities, or i 162967.3 -4- (b) advise, lend money to, guarantee the\" [WESTERN_COPPER_NON_COMPETITION_AGREEMENT.docx]",
+        "gold": [],
+        "intent": "open"
+      },
+      {
+        "id": "q163",
+        "query": "What law governs the endorsement agreement of National Football League Alumni, Inc?",
+        "answer": "The governing law is Illinois [GridironBionutrientsInc_20171206_8_K_EX_10_1_10972555_EX_10_1_Endorsement_Agreem_amendment_1.txt]. An earlier version says California; this is different version / period: GridironBionutrientsInc_20171206_8_K_EX_10_1_10972555_EX_10_1_Endorsement_Agreem_amendment_1.txt is a later amendment (dated 2030-01-15) that replaces the term in GridironBionutrientsInc_20171206_8_K_EX_10_1_10972555_EX_10_1_Endorsement_Agreem.docx.",
+        "gold": [],
+        "intent": "Governing Law"
+      },
+      {
+        "id": "q169",
+        "query": "When does the intellectual property agreement of Ingevity Corporation become effective?",
+        "answer": "The effective date is May 14, 2016 [INGEVITYCORP_05_16_2016_EX_10_5_INTELLECTUAL_PROPERTY_AGREEMENT.html].",
+        "gold": [],
+        "intent": "Effective Date"
+      }
+    ]
+  },
+  "wrong multihop result": {
+    "count": 9,
+    "examples": [
+      {
+        "id": "q222",
+        "query": "Which of these contain an exclusivity commitment: the marketing agreement of Barclays Capital Inc.; the strategic alliance agreement of OXBOW CARBON & MINERALS LLC; the license agreement of YOU ON DEMAND HOLDINGS, INC.; the franchise agreement of The Grilled Cheese Truck, Inc.?",
+        "answer": "Contracts with Exclusivity: SoupmanInc_20150814_8_K_EX_10_1_9230148_EX_10_1_Franchise_Agreement1.json.",
+        "gold": [
+          "Reinsurance_Group_of_America_Incorporated_A_R_REMARKETING_AGREEMENT",
+          "USASYNTHETICFUELCORP_10_21_2010_EX_10_10_STRATEGIC_ALLIANCE_AGREEMENT",
+          "SoupmanInc_20150814_8_K_EX_10_1_9230148_EX_10_1_Franchise_Agreement1"
+        ],
+        "intent": "Exclusivity"
+      },
+      {
+        "id": "q223",
+        "query": "Which of these contain a non-compete clause: the development agreement of Sekisui Diagnostics, LLC; the development agreement of Harpoon Therapeutics, Inc.; the agency agreement of The Scotts Company LLC; the distributor agreement of Hemispherx Biopharma, Inc.?",
+        "answer": "Contracts with Non-Compete: RitterPharmaceuticalsInc_20200313_S_4A_EX_10_54_12055220_EX_10_54_Development_Ag.txt; HarpoonTherapeuticsInc_20200312_10_K_EX_10_18_12051356_EX_10_18_Development_Agre.json; Monsanto_Company_SECOND_A_R_EXCLUSIVE_AGENCY_AND_MARKETING_AGREEMENT.docx.",
+        "gold": [
+          "HarpoonTherapeuticsInc_20200312_10_K_EX_10_18_12051356_EX_10_18_Development_Agre",
+          "Monsanto_Company_SECOND_A_R_EXCLUSIVE_AGENCY_AND_MARKETING_AGREEMENT"
+        ],
+        "intent": "Non-Compete"
+      },
+      {
+        "id": "q225",
+        "query": "Which of these contain audit rights: the development agreement of Sekisui Diagnostics, LLC; the distributor agreement of Hemispherx Biopharma, Inc.; the intellectual property agreement of Babcock & Wilcox Enterprises, Inc.; the development agreement of Harpoon Therapeutics, Inc.?",
+        "answer": "Contracts with Audit Rights: RitterPharmaceuticalsInc_20200313_S_4A_EX_10_54_12055220_EX_10_54_Development_Ag.txt; HarpoonTherapeuticsInc_20200312_10_K_EX_10_18_12051356_EX_10_18_Development_Agre.json.",
+        "gold": [
+          "RitterPharmaceuticalsInc_20200313_S_4A_EX_10_54_12055220_EX_10_54_Development_Ag",
+          "HEMISPHERX_Sales_Marketing_Distribution_and_Supply_Agreement",
+          "HarpoonTherapeuticsInc_20200312_10_K_EX_10_18_12051356_EX_10_18_Development_Agre"
+        ],
+        "intent": "Audit Rights"
+      },
+      {
+        "id": "q228",
+        "query": "Which other agreements under the same governing law as the franchise agreement of The Grilled Cheese Truck, Inc. contain audit rights?",
+        "answer": "Other New York-law agreements with Audit Rights: ICORECONNECTINC_10_13_2010_EX_7_1_Strategic_Alliance_Agreement.pdf; MphaseTechnologiesInc_20030911_10_K_EX_10_15_1560667_EX_10_15_Co_Branding_Agreem.html; N2KINC_10_16_1997_EX_10_16_SPONSORSHIP_AGREEMENT.txt; PACIRA_PHARMACEUTICALS_INC_A_R_STRATEGIC_LICENSING_DISTRIBUTION_AND_MARKETING_AG.json; SigaTechnologiesInc_20190603_8_K_EX_10_1_11695818_EX_10_1_Promotion_Agreement.html; SUCAMPOPHARMACEUTICALS_INC_11_04_2015_EX_10_2_STRATEGIC_ALLIANCE_AGREEMENT.txt; VAPOTHERM_INC_Manufacturing_and_Supply_Agreement.html.",
+        "gold": [
+          "EbixInc_20010515_10_Q_EX_10_3_4049767_EX_10_3_Co_Branding_Agreement",
+          "ICORECONNECTINC_10_13_2010_EX_7_1_Strategic_Alliance_Agreement",
+          "N2KINC_10_16_1997_EX_10_16_SPONSORSHIP_AGREEMENT",
+          "PACIRA_PHARMACEUTICALS_INC_A_R_STRATEGIC_LICENSING_DISTRIBUTION_AND_MARKETING_AG",
+          "SigaTechnologiesInc_20190603_8_K_EX_10_1_11695818_EX_10_1_Promotion_Agreement",
+          "VAPOTHERM_INC_Manufacturing_and_Supply_Agreement"
+        ],
+        "intent": "Audit Rights"
+      },
+      {
+        "id": "q229",
+        "query": "Which other agreements under the same governing law as the distributor agreement of Hemispherx Biopharma, Inc. contain an insurance requirement?",
+        "answer": "Agreements with Insurance: AFSALABANCORPINC_08_01_1996_EX_1_1_AGENCY_AGREEMENT.pdf; AgapeAtpCorp_20191202_10_KA_EX_10_1_11911128_EX_10_1_Supply_Agreement.txt; AMBASSADOREYEWEARGROUPINC_11_17_1997_EX_10_28_ENDORSEMENT_AGREEMENT.json; BIOPURECORP_06_30_1999_EX_10_13_AGENCY_AGREEMENT.html; BizzingoInc_20120322_8_K_EX_10_17_7504499_EX_10_17_Endorsement_Agreement.pdf; Columbia_Laboratories_Bermuda_Ltd_AMEND_NO_2_TO_MANUFACTURING_AND_SUPPLY_AGREEME.html; CURAEGISTECHNOLOGIES_INC_05_26_2010_EX_1_CORPORATE_SPONSORSHIP_AGREEMENT.txt; DovaPharmaceuticalsInc_20181108_10_Q_EX_10_2_11414857_EX_10_2_Promotion_Agreemen.txt; ElPolloLocoHoldingsInc_20200306_10_K_EX_10_16_12041700_EX_10_16_Development_Agre.json; FreezeTagInc_20180411_8_K_EX_10_1_11139603_EX_10_1_Sponsorship_Agreement.pdf; GOOSEHEADINSURANCE_INC_04_02_2018_EX_10_6_Franchise_Agreement.html; GpaqAcquisitionHoldingsInc_20200123_S_4A_EX_10_8_11951679_EX_10_8_Service_Agreem.pdf; GRANTIERRAENERGYINC_05_07_2012_EX_10_6_TRANSPORTATION_CONTRACT.json; GridironBionutrientsInc_20171206_8_K_EX_10_1_10972555_EX_10_1_Endorsement_Agreem.docx; HarpoonTherapeuticsInc_20200312_10_K_EX_10_18_12051356_EX_10_18_Development_Agre.json; HERTZGLOBALHOLDINGS_INC_07_07_2016_EX_10_4_INTELLECTUAL_PROPERTY_AGREEMENT.docx; HERTZGLOBALHOLDINGS_INC_07_07_2016_EX_10_4_INTELLECTUAL_PROPERTY_AGREEMENT_second_copy.txt; MERITLIFEINSURANCECO_06_19_2020_EX_10_XIV_MASTER_SERVICES_AGREEMENT.json; Monsanto_Company_SECOND_A_R_EXCLUSIVE_AGENCY_AND_MARKETING_AGREEMENT.docx; MusclepharmCorp_20170208_10_KA_EX_10_38_9893581_EX_10_38_Co_Branding_Agreement.json; PACIRA_PHARMACEUTICALS_INC_A_R_STRATEGIC_LICENSING_DISTRIBUTION_AND_MARKETING_AG.json; PANDIONTHERAPEUTICSHOLDCOLLC_05_22_2020_EX_10_17_CONSULTING_AGREEMENT.txt; PROFOUNDMEDICALCORP_08_29_2019_EX_4_5_SUPPLY_AGREEMENT.pdf; Reinsurance_Group_of_America_Incorporated_A_R_REMARKETING_AGREEMENT.json; RitterPharmaceuticalsInc_20200313_S_4A_EX_10_54_12055220_EX_10_54_Development_Ag.txt; SigaTechnologiesInc_20190603_8_K_EX_10_1_11695818_EX_10_1_Promotion_Agreement.html; SoupmanInc_20150814_8_K_EX_10_1_9230148_EX_10_1_Franchise_Agreement1.json; ThriventVariableInsuranceAccountB_20190701_N_6_EX_99_D_IV_11720968_EX_99_D_IV_En.txt; TRICITYBANKSHARESCORP_05_15_1998_EX_10_OUTSOURCING_AGREEMENT.docx; VALENCETECHNOLOGYINC_02_14_2003_EX_10_JOINT_VENTURE_CONTRACT.docx; VAPOTHERM_INC_Manufacturing_and_Supply_Agreement.html; WOMENSGOLFUNLIMITEDINC_03_29_2000_EX_10_13_ENDORSEMENT_AGREEMENT.html.",
+        "gold": [
+          "HarpoonTherapeuticsInc_20200312_10_K_EX_10_18_12051356_EX_10_18_Development_Agre",
+          "Monsanto_Company_SECOND_A_R_EXCLUSIVE_AGENCY_AND_MARKETING_AGREEMENT",
+          "RitterPharmaceuticalsInc_20200313_S_4A_EX_10_54_12055220_EX_10_54_Development_Ag"
+        ],
+        "intent": "Insurance"
+      },
+      {
+        "id": "q230",
+        "query": "Which other agreements under the same governing law as the agency agreement of The Scotts Company LLC contain a non-compete clause?",
+        "answer": "Other Delaware-law agreements with Non-Compete: HarpoonTherapeuticsInc_20200312_10_K_EX_10_18_12051356_EX_10_18_Development_Agre.json; RitterPharmaceuticalsInc_20200313_S_4A_EX_10_54_12055220_EX_10_54_Development_Ag.txt.",
+        "gold": [
+          "HarpoonTherapeuticsInc_20200312_10_K_EX_10_18_12051356_EX_10_18_Development_Agre"
+        ],
+        "intent": "Non-Compete"
+      }
+    ]
+  },
+  "contract named in the question was not identified": {
+    "count": 5,
+    "examples": [
+      {
+        "id": "q006",
+        "query": "When will the distributor agreement of Hemispherx Biopharma, Inc. expire?",
+        "answer": "Not found: no document about 'hemispherx biopharma'.",
+        "gold": [
+          "This Agreement between HEMISPHERX and SCIEN shall be in effect beginning the last date of execution set forth on the signature page to the Agreement (the \"Effective Date\") to which this Quality Agreement is Exhibit 2 and remain in effect until HEMISPHERX and SCIEN terminate the Agreement or it is superseded by a revised Quality Agreement executed by both parties.",
+          "The Term will be 3 years from Effective Date with an automatic 2 year term extensions unless otherwise advised by one of the Parties."
+        ],
+        "intent": "Expiration Date"
+      },
+      {
+        "id": "q028",
+        "query": "When was the distributor agreement of Hemispherx Biopharma, Inc. concluded?",
+        "answer": "Not found: no document about 'hemispherx biopharma'.",
+        "gold": [
+          "3-31-16"
+        ],
+        "intent": "Agreement Date"
+      },
+      {
+        "id": "q102",
+        "query": "Does the distributor agreement of Hemispherx Biopharma, Inc. renew by itself, and for how long?",
+        "answer": "Not found: no document about 'hemispherx biopharma'.",
+        "gold": [
+          "The Term will be 3 years from Effective Date with an automatic 2 year term extensions unless otherwise advised by one of the Parties."
+        ],
+        "intent": "Renewal Term"
+      },
+      {
+        "id": "q106",
+        "query": "Does the distributor agreement of Hemispherx Biopharma, Inc. tie a party exclusively to the other?",
+        "answer": "Not found: no document about 'hemispherx biopharma'.",
+        "gold": [
+          "Subject to the condition above, HEMISPHERX hereby grants SCIEN the exclusive license to sell, market, and distribute Product for use in the Field in the Territory for Direct Access/EAP and Regulatory Agency-Approved (RAA) purposes.",
+          "HEMISPHERX hereby grants to SCIEN and SCIEN hereby accepts the right, privilege and exclusive license to use of \"Interferon alfa-n3 (human leukocyte derived)\" solely in connection with the terms of the Sales, Marketing, Distribution and Supply Agreement of Product in the Territory for the Term of this Agreement. S",
+          "Subject to the terms and conditions of this Agreement, HEMISPHERX agrees to exclusively supply Product to SCIEN in the Territory with a minimum expiry of 6 months from the date of shipment."
+        ],
+        "intent": "open"
+      },
+      {
+        "id": "q128",
+        "query": "What is the most a party can be made to pay under the distributor agreement of Hemispherx Biopharma, Inc.?",
+        "answer": "Not found: no document about 'hemispherx biopharma'.",
+        "gold": [
+          "IN NO EVENT WILL EITHER PARTY BE LIABLE FOR ANY INCIDENTAL, SPECIAL OR CONSEQUENTIAL DAMAGES RESULTING FROM THE LICENSE GRANTED PURSUANT TO THIS AGREEMENT OR THE USE OR COMMERCIAL DEVELOPMENT OF PRODUCT."
+        ],
+        "intent": "open"
+      }
+    ]
+  },
+  "wrong apparent result": {
+    "count": 3,
+    "examples": [
+      {
+        "id": "q254",
+        "query": "Which law governs the promotion agreement of Cyberian Outpost, Inc.?",
+        "answer": "The governing law is Texas [CYBERIANOUTPOSTINC_07_09_1998_EX_10_13_PROMOTION_AGREEMENT_amendment_1.txt].",
+        "gold": [
+          "California",
+          "Texas"
+        ],
+        "intent": "Governing Law"
+      },
+      {
+        "id": "q258",
+        "query": "Which law governs the sponsorship agreement of Eco Science Solutions, Inc.?",
+        "answer": "The governing law is California [MphaseTechnologiesInc_20030911_10_K_EX_10_15_1560667_EX_10_15_Co_Branding_Agreem_amendment_1.txt]. An earlier version says Florida; this is different version / period: CURAEGISTECHNOLOGIES_INC_05_26_2010_EX_1_CORPORATE_SPONSORSHIP_AGREEMENT_amendment_1.txt is a later amendment (dated 2030-01-15) that replaces the term in EcoScienceSolutionsInc_20180406_8_K_EX_10_1_11135398_EX_10_1_Sponsorship_Agreeme.html.",
+        "gold": [
+          "Florida",
+          "Illinois"
+        ],
+        "intent": "Governing Law"
+      },
+      {
+        "id": "q272",
+        "query": "Which law governs the endorsement agreement of KI Inc.?",
+        "answer": "\"This Agreement shall be governed by and construed in all respects in accordance with the laws of the State of New York, without giving effect to any conflicts of laws principles.\" [IdeanomicsInc_20151124_8_K_EX_10_2_9354744_EX_10_2_Content_License_Agreement.json] \"The merits of the dispute shall be resolved in accordance with the laws of the State of New York, without reference to its choice of law rules.\" [IdeanomicsInc_20151124_8_K_EX_10_2_9354744_EX_10_2_Content_License_Agreement.json]",
+        "gold": [
+          "California",
+          "Florida"
+        ],
+        "intent": "Governing Law"
+      }
+    ]
+  },
+  "wrong comparison result": {
+    "count": 2,
+    "examples": [
+      {
+        "id": "q238",
+        "query": "Do the collaboration agreement of STW Resources Holding Corp and the service agreement of West Pharmaceutical Services, Inc. have the same governing law?",
+        "answer": "No - different governing law: Texas [STWRESOURCESHOLDINGCORP_08_06_2014_EX_10_1_COOPERATION_AGREEMENT.json] and Singapore [WestPharmaceuticalServicesInc_20200116_8_K_EX_10_1_11947529_EX_10_1_Supply_Agree.txt].",
+        "gold": [
+          "same",
+          "Texas",
+          "Texas"
+        ],
+        "intent": "Governing Law"
+      },
+      {
+        "id": "q247",
+        "query": "Do the distributor agreement of Hemispherx Biopharma, Inc. and the manufacturing agreement of VAPOTHERM, INC. have the same governing law?",
+        "answer": "The governing law is New York [VAPOTHERM_INC_Manufacturing_and_Supply_Agreement.html].",
+        "gold": [
+          "different",
+          "Delaware",
+          "New York"
+        ],
+        "intent": "Governing Law"
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+# versions used for the reported results (Python 3.14)
+torch==2.15.0
+transformers==5.27.1
+tokenizers==0.23.3
+safetensors==0.8.0
+onnxruntime==1.29.0
+numpy==2.5.3
+scikit-learn==1.9.1
+joblib==1.6.0
+pypdf==6.17.0
+python-docx==1.2.0
+beautifulsoup4==4.15.0
+reportlab==5.0.1
+streamlit==1.68.0

@@ -1,0 +1,48 @@
+[
+  {
+    "case": "genuine contradiction",
+    "expected": "conflicting",
+    "got": "conflicting",
+    "passed": true,
+    "answer": "The documents contradict each other on the governing law: Ohio [first.txt] versus Texas [second.txt]. It cannot be decided from the documents which is right.",
+    "reasons": [
+      "same parties, same subject and no later amendment explains the difference"
+    ]
+  },
+  {
+    "case": "reporting period (later amendment)",
+    "expected": "explained_difference",
+    "got": "explained_difference",
+    "passed": true,
+    "answer": "The governing law is Texas [second.txt]. An earlier version says Ohio; this is different version / period: second.txt is a later amendment (dated 2023-06-01) that replaces the term in first.txt.",
+    "reasons": [
+      "different version / period: second.txt is a later amendment (dated 2023-06-01) that replaces the term in first.txt"
+    ]
+  },
+  {
+    "case": "terminology (same value, other words)",
+    "expected": "supported",
+    "got": "supported",
+    "passed": true,
+    "answer": "The governing law is PRC [first.txt].",
+    "reasons": []
+  },
+  {
+    "case": "scope (one clause covers only part of the deal)",
+    "expected": "explained_difference",
+    "got": "explained_difference",
+    "passed": true,
+    "answer": "The governing law is Ohio [first.txt]. second.txt says Texas, which is not a contradiction: different scope: one clause covers the whole agreement, the other dispute about intellectual property in the sensor software.",
+    "reasons": [
+      "different scope: one clause covers the whole agreement, the other dispute about intellectual property in the sensor software"
+    ]
+  },
+  {
+    "case": "entity (other parties)",
+    "expected": "supported",
+    "got": "supported",
+    "passed": true,
+    "answer": "The governing law is Ohio [first.txt].",
+    "reasons": []
+  }
+]

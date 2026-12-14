@@ -1,0 +1,35 @@
+{
+  "classes": 42,
+  "train": 1007,
+  "test_questions": 200,
+  "tfidf_logreg": {
+    "validation": {
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    "test": {
+      "accuracy": 0.555,
+      "macro_f1": 0.454
+    }
+  },
+  "frozen_minilm": {
+    "validation": {
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    "test": {
+      "accuracy": 0.65,
+      "macro_f1": 0.419
+    }
+  },
+  "finetuned_minilm": {
+    "validation": {
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    "test": {
+      "accuracy": 0.765,
+      "macro_f1": 0.5
+    }
+  }
+}

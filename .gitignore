@@ -1,0 +1,14 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# made again when documents are added in the app; may contain private uploads
+store/
+
+# raw downloads, fetched again by prepare_data.py and train.py
+data/raw/
+
+# temporary files
+cache/
+~$*

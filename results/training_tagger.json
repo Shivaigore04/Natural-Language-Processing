@@ -1,0 +1,40 @@
+{
+  "train_chunks": 15329,
+  "test_chunks": 10569,
+  "measure": "mean average precision",
+  "tfidf": {
+    "dev": 0.57,
+    "test": 0.599
+  },
+  "pretrained_minilm": {
+    "dev": 0.362,
+    "test": 0.362
+  },
+  "finetuned_minilm": {
+    "dev": 0.467,
+    "test": 0.485
+  },
+  "mix_of_tfidf_and_finetuned": {
+    "0.0": {
+      "dev": 0.467,
+      "test": 0.485
+    },
+    "0.25": {
+      "dev": 0.513,
+      "test": 0.538
+    },
+    "0.5": {
+      "dev": 0.543,
+      "test": 0.574
+    },
+    "0.75": {
+      "dev": 0.569,
+      "test": 0.597
+    },
+    "1.0": {
+      "dev": 0.57,
+      "test": 0.599
+    }
+  },
+  "chosen_tfidf_weight_on_dev": 1.0
+}

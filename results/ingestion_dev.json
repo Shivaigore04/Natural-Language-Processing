@@ -1,0 +1,19 @@
+{
+  "documents": 47,
+  "chunks": 4571,
+  "formats": {
+    "txt": 15,
+    "pdf": 8,
+    "docx": 8,
+    "html": 8,
+    "json": 8
+  },
+  "build_seconds": 93.1,
+  "document_type_accuracy": 0.875,
+  "governing_law_accuracy": 0.889,
+  "agreement_date_accuracy": 0.769,
+  "party_found_rate": 1.0,
+  "near_duplicates_flagged": 4,
+  "documents_with_versions": 14,
+  "relations": 520
+}

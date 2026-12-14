@@ -1,0 +1,135 @@
+{
+  "whole_collection": {
+    "bm25": {
+      "recall@1": 0.073,
+      "recall@3": 0.113,
+      "recall@5": 0.16,
+      "recall@10": 0.227,
+      "mrr": 0.111,
+      "ms_per_query": 8.2
+    },
+    "dense": {
+      "recall@1": 0.113,
+      "recall@3": 0.16,
+      "recall@5": 0.213,
+      "recall@10": 0.28,
+      "mrr": 0.156,
+      "ms_per_query": 12.2
+    },
+    "clause": {
+      "recall@1": 0.033,
+      "recall@3": 0.08,
+      "recall@5": 0.107,
+      "recall@10": 0.167,
+      "mrr": 0.067,
+      "ms_per_query": 1.4
+    },
+    "graph": {
+      "recall@1": 0.093,
+      "recall@3": 0.16,
+      "recall@5": 0.187,
+      "recall@10": 0.287,
+      "mrr": 0.141,
+      "ms_per_query": 40.2
+    },
+    "temporal": {
+      "recall@1": 0.013,
+      "recall@3": 0.033,
+      "recall@5": 0.033,
+      "recall@10": 0.033,
+      "mrr": 0.021,
+      "ms_per_query": 756.5
+    },
+    "hybrid": {
+      "recall@1": 0.1,
+      "recall@3": 0.213,
+      "recall@5": 0.247,
+      "recall@10": 0.32,
+      "mrr": 0.164,
+      "ms_per_query": 18.1
+    },
+    "adaptive": {
+      "recall@1": 0.133,
+      "recall@3": 0.233,
+      "recall@5": 0.287,
+      "recall@10": 0.36,
+      "mrr": 0.197,
+      "ms_per_query": 24.5
+    },
+    "rerank": {
+      "recall@1": 0.18,
+      "recall@3": 0.26,
+      "recall@5": 0.347,
+      "recall@10": 0.4,
+      "mrr": 0.241,
+      "ms_per_query": 222.0
+    }
+  },
+  "given_contract": {
+    "bm25": {
+      "recall@1": 0.087,
+      "recall@3": 0.133,
+      "recall@5": 0.187,
+      "recall@10": 0.313,
+      "mrr": 0.137,
+      "ms_per_query": 5.8
+    },
+    "dense": {
+      "recall@1": 0.34,
+      "recall@3": 0.533,
+      "recall@5": 0.587,
+      "recall@10": 0.68,
+      "mrr": 0.45,
+      "ms_per_query": 10.8
+    },
+    "clause": {
+      "recall@1": 0.733,
+      "recall@3": 0.8,
+      "recall@5": 0.807,
+      "recall@10": 0.827,
+      "mrr": 0.769,
+      "ms_per_query": 0.0
+    },
+    "graph": {
+      "recall@1": 0.1,
+      "recall@3": 0.16,
+      "recall@5": 0.193,
+      "recall@10": 0.293,
+      "mrr": 0.146,
+      "ms_per_query": 1.7
+    },
+    "temporal": {
+      "recall@1": 0.173,
+      "recall@3": 0.267,
+      "recall@5": 0.3,
+      "recall@10": 0.367,
+      "mrr": 0.23,
+      "ms_per_query": 13.0
+    },
+    "hybrid": {
+      "recall@1": 0.187,
+      "recall@3": 0.4,
+      "recall@5": 0.527,
+      "recall@10": 0.633,
+      "mrr": 0.322,
+      "ms_per_query": 17.6
+    },
+    "adaptive": {
+      "recall@1": 0.56,
+      "recall@3": 0.747,
+      "recall@5": 0.82,
+      "recall@10": 0.847,
+      "mrr": 0.664,
+      "ms_per_query": 16.8
+    },
+    "rerank": {
+      "recall@1": 0.173,
+      "recall@3": 0.333,
+      "recall@5": 0.467,
+      "recall@10": 0.733,
+      "mrr": 0.304,
+      "ms_per_query": 203.0
+    }
+  },
+  "questions": 150
+}

@@ -1,0 +1,157 @@
+{
+ "note": "Questions that name no contract, written by the AI to choose question_threshold on DEV. Not used for training and not part of the test questions (QUESTIONS in prepare_data.py, OFF_TOPIC in evaluate.py).",
+ "clause": [
+  [
+   "Which state's rules decide a dispute about the agreement?",
+   "Governing Law"
+  ],
+  [
+   "What legislation is the contract subject to?",
+   "Governing Law"
+  ],
+  [
+   "When was the agreement signed?",
+   "Agreement Date"
+  ],
+  [
+   "What day does the contract start to bind the parties?",
+   "Effective Date"
+  ],
+  [
+   "When is the agreement over?",
+   "Expiration Date"
+  ],
+  [
+   "How many years is the agreement valid?",
+   "Expiration Date"
+  ],
+  [
+   "Is the contract prolonged automatically?",
+   "Renewal Term"
+  ],
+  [
+   "How many days before the end do we have to say we do not want to renew?",
+   "Notice Period To Terminate Renewal"
+  ],
+  [
+   "Can the contract be transferred to another company?",
+   "Anti-Assignment"
+  ],
+  [
+   "Is consent required before rights are assigned?",
+   "Anti-Assignment"
+  ],
+  [
+   "Is there a ceiling on damages?",
+   "Cap On Liability"
+  ],
+  [
+   "Can either side cancel at any time for no reason?",
+   "Termination For Convenience"
+  ],
+  [
+   "May the licensor check our accounting books?",
+   "Audit Rights"
+  ],
+  [
+   "Is the distributor the only one allowed to sell the products?",
+   "Exclusivity"
+  ],
+  [
+   "Are we allowed to work for a competitor?",
+   "Non-Compete"
+  ],
+  [
+   "Who may use the trademark and for what?",
+   "License Grant"
+  ],
+  [
+   "Which insurance policies have to be in place?",
+   "Insurance"
+  ],
+  [
+   "How many units do we have to purchase at least each year?",
+   "Minimum Commitment"
+  ],
+  [
+   "Is it forbidden to hire the other company's employees?",
+   "No-Solicit Of Employees"
+  ],
+  [
+   "What happens if the company is sold or merges?",
+   "Change Of Control"
+  ],
+  [
+   "How long is the product guaranteed against faults?",
+   "Warranty Duration"
+  ],
+  [
+   "Who owns inventions made during the project?",
+   "Ip Ownership Assignment"
+  ],
+  [
+   "How are the profits shared?",
+   "Revenue/Profit Sharing"
+  ],
+  [
+   "Is the source code kept with an escrow agent?",
+   "Source Code Escrow"
+  ],
+  [
+   "Must the parties refrain from criticising each other in public?",
+   "Non-Disparagement"
+  ],
+  [
+   "Tell me whether the books can be inspected in any of the agreements.",
+   "Audit Rights"
+  ],
+  [
+   "Is there a limit on what a side has to pay if something goes wrong under any of the agreements?",
+   "Cap On Liability"
+  ],
+  [
+   "Does any of the agreements stop the parties from selling the contract on to a third party?",
+   "Anti-Assignment"
+  ],
+  [
+   "From what moment are the agreements in force?",
+   "Effective Date"
+  ],
+  [
+   "For how long does any of the agreements last?",
+   "Expiration Date"
+  ]
+ ],
+ "unrelated": [
+  "What is the deadline for handing in the report?",
+  "When is the exam?",
+  "How many pages must the essay have?",
+  "Which programming language should be used?",
+  "How many test questions must the evaluation contain?",
+  "What grade do I need to pass the course?",
+  "Who is the managing director?",
+  "How many people work at the company?",
+  "What was the turnover last year?",
+  "What is the office address?",
+  "What is the password for the wifi?",
+  "How do I reset my phone?",
+  "Who painted the Mona Lisa?",
+  "What is the speed of light?",
+  "When did the Second World War end?",
+  "How many calories are in an apple?",
+  "How do I change a bicycle tyre?",
+  "What is the best way to learn the guitar?",
+  "Which river is the longest in the world?",
+  "How much does a litre of milk cost?",
+  "When does the supermarket open?",
+  "What are the symptoms of the flu?",
+  "How does photosynthesis work?",
+  "What is twelve multiplied by nine?",
+  "Which film won the most awards?",
+  "What is the submission deadline?",
+  "When do the holidays start?",
+  "How long does the bus take to the airport?",
+  "Who is responsible for marking the exam?",
+  "What is the minimum age to drive a car?"
+ ]
+}

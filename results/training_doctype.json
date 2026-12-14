@@ -1,0 +1,46 @@
+{
+  "train": 368,
+  "dev": 40,
+  "test": 102,
+  "classes": 25,
+  "keyword_only": {
+    "dev": {
+      "accuracy": 0.85,
+      "macro_f1": 0.869
+    },
+    "test": {
+      "accuracy": 0.686,
+      "macro_f1": 0.678
+    }
+  },
+  "minilm_embedding_logreg": {
+    "dev": {
+      "accuracy": 0.75,
+      "macro_f1": 0.685
+    },
+    "test": {
+      "accuracy": 0.637,
+      "macro_f1": 0.6
+    }
+  },
+  "tfidf_logreg": {
+    "dev": {
+      "accuracy": 0.8,
+      "macro_f1": 0.73
+    },
+    "test": {
+      "accuracy": 0.676,
+      "macro_f1": 0.609
+    }
+  },
+  "keyword_then_tfidf": {
+    "dev": {
+      "accuracy": 0.875,
+      "macro_f1": 0.893
+    },
+    "test": {
+      "accuracy": 0.824,
+      "macro_f1": 0.805
+    }
+  }
+}

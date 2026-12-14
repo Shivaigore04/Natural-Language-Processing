@@ -1,0 +1,88 @@
+{
+  "contractnli_test_human_labels": {
+    "pairs": 2091,
+    "rules_only": {
+      "accuracy": 0.463,
+      "unsupported_precision": 0.0,
+      "unsupported_recall": 0.0,
+      "unsupported_f1": 0.0,
+      "supported_wrongly_rejected": 0,
+      "unsupported_wrongly_accepted": 1123
+    },
+    "nli_only": {
+      "accuracy": 0.933,
+      "unsupported_precision": 0.95,
+      "unsupported_recall": 0.924,
+      "unsupported_f1": 0.937,
+      "supported_wrongly_rejected": 55,
+      "unsupported_wrongly_accepted": 85
+    },
+    "rules_and_nli": {
+      "accuracy": 0.933,
+      "unsupported_precision": 0.95,
+      "unsupported_recall": 0.924,
+      "unsupported_f1": 0.937,
+      "supported_wrongly_rejected": 55,
+      "unsupported_wrongly_accepted": 85
+    }
+  },
+  "constructed_from_test_contracts": {
+    "pairs": 600,
+    "rules_only": {
+      "accuracy": 0.633,
+      "unsupported_precision": 1.0,
+      "unsupported_recall": 0.42,
+      "unsupported_f1": 0.591,
+      "supported_wrongly_rejected": 0,
+      "unsupported_wrongly_accepted": 220
+    },
+    "nli_only": {
+      "accuracy": 0.983,
+      "unsupported_precision": 0.997,
+      "unsupported_recall": 0.976,
+      "unsupported_f1": 0.987,
+      "supported_wrongly_rejected": 1,
+      "unsupported_wrongly_accepted": 9
+    },
+    "rules_and_nli": {
+      "accuracy": 0.985,
+      "unsupported_precision": 0.997,
+      "unsupported_recall": 0.979,
+      "unsupported_f1": 0.988,
+      "supported_wrongly_rejected": 1,
+      "unsupported_wrongly_accepted": 8
+    }
+  },
+  "handwritten": {
+    "pairs": 24,
+    "rules_only": {
+      "accuracy": 0.458,
+      "unsupported_precision": 1.0,
+      "unsupported_recall": 0.188,
+      "unsupported_f1": 0.316,
+      "supported_wrongly_rejected": 0,
+      "unsupported_wrongly_accepted": 13
+    },
+    "nli_only": {
+      "accuracy": 0.667,
+      "unsupported_precision": 0.9,
+      "unsupported_recall": 0.562,
+      "unsupported_f1": 0.692,
+      "supported_wrongly_rejected": 1,
+      "unsupported_wrongly_accepted": 7
+    },
+    "rules_and_nli": {
+      "accuracy": 0.667,
+      "unsupported_precision": 0.9,
+      "unsupported_recall": 0.562,
+      "unsupported_f1": 0.692,
+      "supported_wrongly_rejected": 1,
+      "unsupported_wrongly_accepted": 7
+    }
+  },
+  "missing_evidence_auc": {
+    "clause_classifier": 0.82,
+    "cosine": 0.729,
+    "cross_encoder": 0.604
+  }
+}

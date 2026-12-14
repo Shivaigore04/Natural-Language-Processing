@@ -1,0 +1,47 @@
+{
+  "train_windows": 1054,
+  "regex_baseline": {
+    "PARTY": {
+      "precision": 0.639,
+      "recall": 0.354,
+      "f1": 0.455
+    },
+    "DATE": {
+      "precision": 0.683,
+      "recall": 0.949,
+      "f1": 0.794
+    },
+    "LAW": {
+      "precision": 0.948,
+      "recall": 0.948,
+      "f1": 0.948
+    },
+    "ALL": {
+      "precision": 0.714,
+      "recall": 0.512,
+      "f1": 0.596
+    }
+  },
+  "finetuned_minilm": {
+    "PARTY": {
+      "precision": 0.556,
+      "recall": 0.803,
+      "f1": 0.657
+    },
+    "DATE": {
+      "precision": 0.581,
+      "recall": 0.847,
+      "f1": 0.69
+    },
+    "LAW": {
+      "precision": 0.81,
+      "recall": 0.883,
+      "f1": 0.845
+    },
+    "ALL": {
+      "precision": 0.589,
+      "recall": 0.82,
+      "f1": 0.686
+    }
+  }
+}

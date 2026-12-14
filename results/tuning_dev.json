@@ -1,0 +1,321 @@
+{
+  "intent_threshold": {
+    "chosen": 0.3,
+    "trials": {
+      "0.1": {
+        "accuracy": 0.743,
+        "mean_over_categories": 0.868,
+        "apparent": 1.0,
+        "clause": 0.65,
+        "comparison": 1.0,
+        "contradiction": 1.0,
+        "multihop": 0.625,
+        "relationship": 1.0,
+        "unanswerable": 0.8,
+        "multihop_f1": 0.857,
+        "conflict_precision": 1.0,
+        "seconds_per_query": 0.24
+      },
+      "0.3": {
+        "accuracy": 0.752,
+        "mean_over_categories": 0.87,
+        "apparent": 1.0,
+        "clause": 0.667,
+        "comparison": 1.0,
+        "contradiction": 1.0,
+        "multihop": 0.625,
+        "relationship": 1.0,
+        "unanswerable": 0.8,
+        "multihop_f1": 0.857,
+        "conflict_precision": 1.0,
+        "seconds_per_query": 0.25
+      },
+      "0.6": {
+        "accuracy": 0.706,
+        "mean_over_categories": 0.844,
+        "apparent": 1.0,
+        "clause": 0.633,
+        "comparison": 1.0,
+        "contradiction": 1.0,
+        "multihop": 0.625,
+        "relationship": 1.0,
+        "unanswerable": 0.65,
+        "multihop_f1": 0.857,
+        "conflict_precision": 1.0,
+        "seconds_per_query": 0.26
+      }
+    }
+  },
+  "clause_threshold": {
+    "chosen": 0.2,
+    "trials": {
+      "0.05": {
+        "accuracy": 0.734,
+        "mean_over_categories": 0.846,
+        "apparent": 1.0,
+        "clause": 0.7,
+        "comparison": 1.0,
+        "contradiction": 1.0,
+        "multihop": 0.625,
+        "relationship": 1.0,
+        "unanswerable": 0.6,
+        "multihop_f1": 0.857,
+        "conflict_precision": 1.0,
+        "seconds_per_query": 0.26
+      },
+      "0.1": {
+        "accuracy": 0.743,
+        "mean_over_categories": 0.858,
+        "apparent": 1.0,
+        "clause": 0.683,
+        "comparison": 1.0,
+        "contradiction": 1.0,
+        "multihop": 0.625,
+        "relationship": 1.0,
+        "unanswerable": 0.7,
+        "multihop_f1": 0.857,
+        "conflict_precision": 1.0,
+        "seconds_per_query": 0.24
+      },
+      "0.2": {
+        "accuracy": 0.752,
+        "mean_over_categories": 0.87,
+        "apparent": 1.0,
+        "clause": 0.667,
+        "comparison": 1.0,
+        "contradiction": 1.0,
+        "multihop": 0.625,
+        "relationship": 1.0,
+        "unanswerable": 0.8,
+        "multihop_f1": 0.857,
+        "conflict_precision": 1.0,
+        "seconds_per_query": 0.24
+      },
+      "0.35": {
+        "accuracy": 0.743,
+        "mean_over_categories": 0.873,
+        "apparent": 1.0,
+        "clause": 0.633,
+        "comparison": 1.0,
+        "contradiction": 1.0,
+        "multihop": 0.625,
+        "relationship": 1.0,
+        "unanswerable": 0.85,
+        "multihop_f1": 0.857,
+        "conflict_precision": 1.0,
+        "seconds_per_query": 0.24
+      },
+      "0.5": {
+        "accuracy": 0.725,
+        "mean_over_categories": 0.839,
+        "apparent": 1.0,
+        "clause": 0.6,
+        "comparison": 1.0,
+        "contradiction": 0.75,
+        "multihop": 0.625,
+        "relationship": 1.0,
+        "unanswerable": 0.9,
+        "multihop_f1": 0.857,
+        "conflict_precision": 1.0,
+        "seconds_per_query": 0.33
+      },
+      "0.7": {
+        "accuracy": 0.697,
+        "mean_over_categories": 0.832,
+        "apparent": 1.0,
+        "clause": 0.55,
+        "comparison": 1.0,
+        "contradiction": 0.75,
+        "multihop": 0.625,
+        "relationship": 1.0,
+        "unanswerable": 0.9,
+        "multihop_f1": 0.857,
+        "conflict_precision": 1.0,
+        "seconds_per_query": 0.3
+      }
+    }
+  },
+  "list_threshold": {
+    "chosen": 0.2,
+    "trials": {
+      "0.2": {
+        "accuracy": 0.752,
+        "mean_over_categories": 0.87,
+        "apparent": 1.0,
+        "clause": 0.667,
+        "comparison": 1.0,
+        "contradiction": 1.0,
+        "multihop": 0.625,
+        "relationship": 1.0,
+        "unanswerable": 0.8,
+        "multihop_f1": 0.857,
+        "conflict_precision": 1.0,
+        "seconds_per_query": 0.28
+      },
+      "0.35": {
+        "accuracy": 0.752,
+        "mean_over_categories": 0.87,
+        "apparent": 1.0,
+        "clause": 0.667,
+        "comparison": 1.0,
+        "contradiction": 1.0,
+        "multihop": 0.625,
+        "relationship": 1.0,
+        "unanswerable": 0.8,
+        "multihop_f1": 0.857,
+        "conflict_precision": 1.0,
+        "seconds_per_query": 0.29
+      },
+      "0.5": {
+        "accuracy": 0.734,
+        "mean_over_categories": 0.835,
+        "apparent": 1.0,
+        "clause": 0.667,
+        "comparison": 1.0,
+        "contradiction": 1.0,
+        "multihop": 0.375,
+        "relationship": 1.0,
+        "unanswerable": 0.8,
+        "multihop_f1": 0.79,
+        "conflict_precision": 1.0,
+        "seconds_per_query": 0.28
+      },
+      "0.7": {
+        "accuracy": 0.734,
+        "mean_over_categories": 0.835,
+        "apparent": 1.0,
+        "clause": 0.667,
+        "comparison": 1.0,
+        "contradiction": 1.0,
+        "multihop": 0.375,
+        "relationship": 1.0,
+        "unanswerable": 0.8,
+        "multihop_f1": 0.665,
+        "conflict_precision": 1.0,
+        "seconds_per_query": 0.27
+      },
+      "0.85": {
+        "accuracy": 0.734,
+        "mean_over_categories": 0.835,
+        "apparent": 1.0,
+        "clause": 0.667,
+        "comparison": 1.0,
+        "contradiction": 1.0,
+        "multihop": 0.375,
+        "relationship": 1.0,
+        "unanswerable": 0.8,
+        "multihop_f1": 0.545,
+        "conflict_precision": 1.0,
+        "seconds_per_query": 0.27
+      }
+    }
+  },
+  "nli_support_threshold": {
+    "chosen": 0.3,
+    "trials": {
+      "0.3": {
+        "accuracy": 0.752,
+        "mean_over_categories": 0.87,
+        "apparent": 1.0,
+        "clause": 0.667,
+        "comparison": 1.0,
+        "contradiction": 1.0,
+        "multihop": 0.625,
+        "relationship": 1.0,
+        "unanswerable": 0.8,
+        "multihop_f1": 0.857,
+        "conflict_precision": 1.0,
+        "seconds_per_query": 0.28
+      },
+      "0.5": {
+        "accuracy": 0.752,
+        "mean_over_categories": 0.87,
+        "apparent": 1.0,
+        "clause": 0.667,
+        "comparison": 1.0,
+        "contradiction": 1.0,
+        "multihop": 0.625,
+        "relationship": 1.0,
+        "unanswerable": 0.8,
+        "multihop_f1": 0.857,
+        "conflict_precision": 1.0,
+        "seconds_per_query": 0.28
+      },
+      "0.8": {
+        "accuracy": 0.752,
+        "mean_over_categories": 0.87,
+        "apparent": 1.0,
+        "clause": 0.667,
+        "comparison": 1.0,
+        "contradiction": 1.0,
+        "multihop": 0.625,
+        "relationship": 1.0,
+        "unanswerable": 0.8,
+        "multihop_f1": 0.857,
+        "conflict_precision": 1.0,
+        "seconds_per_query": 0.27
+      }
+    }
+  },
+  "rrf_k": {
+    "chosen": 5,
+    "trials": {
+      "5": {
+        "accuracy": 0.771,
+        "mean_over_categories": 0.875,
+        "apparent": 1.0,
+        "clause": 0.7,
+        "comparison": 1.0,
+        "contradiction": 1.0,
+        "multihop": 0.625,
+        "relationship": 1.0,
+        "unanswerable": 0.8,
+        "multihop_f1": 0.857,
+        "conflict_precision": 1.0,
+        "seconds_per_query": 0.28
+      },
+      "10": {
+        "accuracy": 0.752,
+        "mean_over_categories": 0.87,
+        "apparent": 1.0,
+        "clause": 0.667,
+        "comparison": 1.0,
+        "contradiction": 1.0,
+        "multihop": 0.625,
+        "relationship": 1.0,
+        "unanswerable": 0.8,
+        "multihop_f1": 0.857,
+        "conflict_precision": 1.0,
+        "seconds_per_query": 0.27
+      },
+      "30": {
+        "accuracy": 0.752,
+        "mean_over_categories": 0.87,
+        "apparent": 1.0,
+        "clause": 0.667,
+        "comparison": 1.0,
+        "contradiction": 1.0,
+        "multihop": 0.625,
+        "relationship": 1.0,
+        "unanswerable": 0.8,
+        "multihop_f1": 0.857,
+        "conflict_precision": 1.0,
+        "seconds_per_query": 0.27
+      },
+      "60": {
+        "accuracy": 0.734,
+        "mean_over_categories": 0.865,
+        "apparent": 1.0,
+        "clause": 0.633,
+        "comparison": 1.0,
+        "contradiction": 1.0,
+        "multihop": 0.625,
+        "relationship": 1.0,
+        "unanswerable": 0.8,
+        "multihop_f1": 0.857,
+        "conflict_precision": 1.0,
+        "seconds_per_query": 0.29
+      }
+    }
+  }
+}
